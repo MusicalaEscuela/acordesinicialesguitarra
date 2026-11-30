@@ -37,11 +37,22 @@
         <button type="button" data-family="all" aria-pressed="false">Todos</button>
       </div>
     </section>
-    <details class="guide">
-      <summary>Cómo leer los diagramas</summary>
-      <p>Las cuerdas van de la 6.ª a la 1.ª, de izquierda a derecha, en afinación estándar (Mi, La, Re, Sol, Si, Mi). <strong>×</strong> indica una cuerda que no se toca y <strong>○</strong>, una cuerda al aire.</p>
-      <p>Los números sobre los puntos indican el dedo sugerido. 1 es índice, 2 medio, 3 anular y 4 meñique. Una barra indica cejilla. Si el diagrama comienza más arriba del mástil, verás el número del primer traste.</p>
-      <p>Empieza con Mi menor y La menor. Alterna cada cuatro pulsos y comprueba que cada cuerda suene limpia.</p>
+    <details class="guide" id="tutorial">
+      <summary>Cómo leer un diagrama de acordes</summary>
+      <div class="guide-body">
+        <ol class="guide-steps">
+          <li><strong>Ubica las cuerdas.</strong> Las líneas verticales van de la 6.ª cuerda (la más gruesa, a la izquierda) a la 1.ª (la más delgada, a la derecha).</li>
+          <li><strong>Cuenta los trastes.</strong> Cada espacio entre líneas horizontales es un traste. Cuenta desde arriba, empezando en el 1. Si aparece «5 tr.», el primer espacio corresponde al traste 5.</li>
+          <li><strong>Coloca los dedos.</strong> Cada punto indica dónde presionar. El número dentro del punto indica el dedo: 1 índice, 2 medio, 3 anular y 4 meñique. Una barra que une puntos indica que un mismo dedo pisa varias cuerdas (cejilla).</li>
+          <li><strong>Elige qué cuerdas tocar.</strong> <strong>○</strong> significa que la cuerda suena al aire, sin presionarla. <strong>×</strong> significa que debes evitar esa cuerda. Los números de abajo indican los trastes, y el 0 representa una cuerda al aire.</li>
+        </ol>
+        <div class="guide-example">
+          <h3>Prueba con La menor (Am)</h3>
+          <div id="guide-diagram"></div>
+          <p>Pon el índice en la 2.ª cuerda, traste 1. Pon el medio en la 4.ª y el anular en la 3.ª, ambos en el traste 2.</p>
+          <p>Toca de la 5.ª a la 1.ª, una cuerda a la vez. La 5.ª y la 1.ª suenan al aire. Evita la 6.ª.</p>
+        </div>
+      </div>
     </details>
     <section aria-labelledby="results-title">
       <div class="results-heading">

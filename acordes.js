@@ -325,4 +325,13 @@ more.addEventListener('click', () => {
     firstNew.focus();
   }
 });
+const guideChord = bySymbol.get('Am');
+document.getElementById('guide-diagram').append(draw(positions(guideChord, guideChord.root)[0]));
+
+const guide = document.getElementById('tutorial');
+function openLinkedGuide() {
+  if (location.hash === '#tutorial') guide.open = true;
+}
+window.addEventListener('hashchange', openLinkedGuide);
+openLinkedGuide();
 render();
